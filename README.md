@@ -1,5 +1,5 @@
-# Ex04 Time Table
-## Date:05.12.2026
+# Ex03 Time Table
+## Date:
 
 ## AIM
 To write a html webpage page to display your slot timetable.
@@ -9,138 +9,132 @@ To write a html webpage page to display your slot timetable.
 Create a Django-admin Interface.
 
 ### STEP 2
-Create an App inside the Django project.
-
-### STEP 2
-Create a static folder uder the created App and insert HTML code.
+Create a static folder and inert HTML code.
 
 ### STEP 3
-Create a simple table using ```<table>``` tag in html with the relevant attributes.
+Create a simple table using ```<table>``` tag in html.
 
 ### STEP 4
-Add rows using ```<tr>``` tag.
+Add header row using ```<th>``` tag.
 
 ### STEP 5
-Add your course schedule using ```<td>``` tag.
+Add your timetable using ```<td>``` tag.
 
 ### STEP 6
 Execute the program using runserver command.
 
 ## PROGRAM
 ```
-<html>
-    <head>
-        <title>Slot Time Table</title>
-    </head>
-    <body>
-        <img src="logo.png" width="780" height="100">
-        <table border="3" cellspacing="5" cellpadding="5" align="center" width="780" style="background-color: cyan;">
-            <caption>
-                <h3 align="center" style="color: black;"><b>SLOT TIME TABLE - U RISHINDER (26008317)</b></h3>
-            </caption>
-            <tr style="background-color:lightgreen;">
-                <th>Day/Time</th>
-                <th>Monday</th>
-                <th>Tuesday</th>
-                <th>Wednesday</th>
-                <th>Thursday</th>
-                <th>Friday</th>
-                <th>Saturday</th>
-            </tr>
-            <tr>
-                <th style="background-color:lightgreen;">08:00 AM - 09:30 AM</th>
-                <td align="center">PHY</td>
-                <td align="center">MAT</td>
-                <td align="center">FWAD</td>
-                <td align="center">PHY</td>
-                <td align="center">PHY</td>
-                <td align="center">PS</td>
-            </tr>
-             <tr>
-                <th style="background-color:lightgreen;">10:00 AM - 11:30 AM</th>
-                <td align="center">FWAD</td>
-                <td align="center">MAT</td>
-                <td colspan="4" align="center">FREE SLOT</td>
-            </tr>
-             <tr>
-                <th style="background-color:lightgreen;">11:30 AM - 01:00 PM</th>
-                <td colspan="6" align="center">MENTOR MEET <b>/</b> LUNCH</td>
-                </tr>
-             <tr>
-                <th style="background-color:lightgreen;">01:15 PM - 02:45 PM</th>
-                <td align="center">FREE SLOT</td>
-                <td align="center">FWAD</td>
-                <td align="center">FREE SLOT</td>
-                <td align="center">PS</td>
-                <td align="center">FREE SLOT</td>
-                <td align="center">FREE SLOT</td>
-            </tr>
-             <tr>
-                <th style="background-color:lightgreen;">03:00 PM - 04:30 PM</th>
-                <td align="center">EDM</td>
-                <td align="center">FREE SLOT</td>
-                <td align="center">CDS</td>
-                <td align="center">BEEE</td>
-                <td align="center">EDM</td>
-                <td align="center">FREE SLOT</td>
-            </tr>
+
+<!DOCTYPE html>
+<html> 
+<head>
+    <title>Timetable</title>
+</head>            
+<title>Google <div class="Timetable"></div></title>
+    <body> 
+     <center> 
+     <img src="/logo.png" height="150" width="800">
+     </center>
+      <h3 align="center">  SLOT TIME TABLE - STUDENT NAME ( ROLL NO. ) </h3>
+        <table align="center" border="5" cellpadding="6" cellspacing="2" bgcolor="cyan">
+        <tr>
+          <th bgcolor="brown">Day</th>    
+          <th bgcolor="brown">8-10</th>
+          <th bgcolor="brown">10-12</th>
+          <th bgcolor="brown">12-1</th>
+          <th bgcolor="brown">1-3</th>
+          <th bgcolor="brown">3-5</th>
+        </tr>
+        <tr>
+           <th bgcolor="brown">MONDAY </th>
+           <td>EDM  </td>
+           <td>DIGITAL ELECTRONICS   </td>
+           <td rowspan="6">L<br>U<br>N<br>C<br>H </td>
+           <td>WEBAPP   </td>
+           <td>FREE SLOT  </td>
+        </tr>
+        <tr>
+            <th bgcolor="brown">TUESDAY  </th>
+            <td>FREE SLOT </td>
+            <td>CALCULUS</td>
+            <td>CALCULUS  </td>
+            <td>FREE SLOT </td>
+         </tr> 
+         <tr>
+            <th bgcolor="brown">WEDNESDAY </th>
+            <td>EDM </td>
+            <td>FREE SLOT </td>
+            <td>FREE SLOT  </td>
+            <td>PYTHON </td>
+         </tr> 
+         <tr>
+            <th bgcolor="brown">THURSDAY  </th>
+            <td> DIGITAL ELECTRONICS</td>
+            <td>WEBAPP</td>
+            <td>GERMAN  </td>
+            <td>FREE SLOT </td>
+         </tr>
+          <tr>
+            <th bgcolor="brown">FRIDAY    </th>
+            <td>FREE SLOT  </td>
+            <td>FREE SLOT  </td>
+            <td>WEBAPP </td>
+            <td>PYTHON </td>
+         </tr>
+         <tr>
+            <th bgcolor="BROWN">SATURDAY  </th>
+            <td>FREE SLOT</td>
+            <td>FREE SLOT </td>
+            <td>GERMAN </td>
+            <td>PYTHON </td>
+         </tr>
         </table>
-        <br>
-        <br>
-        <table  border="3" cellspacing="5" cellpadding="5" align="center" width="780">
-            <tr>
-                <th><b>S.No</b></th>
-                <th><b>SUBJECT CODE</b></th>
-                <th><b>SUBJECT NAME</b></th>
-            </tr>
-            <tr>
-                <td align="center">1</td>
-                <td align="center">19AI414</td>
-                <td align="center">Fundamentals of Web Application Development</td>
-            </tr>
-            <tr>
-                <td align="center">2</td>
-                <td align="center">19AI301</td>
-                <td align="center">Python Programming</td>
-            </tr>
-            <tr>
-                <td align="center">3</td>
-                <td align="center">19EY708</td>
-                <td align="center">Career Development Skills</td>
-            </tr>
-            <tr>
-                <td align="center">4</td>
-                <td align="center">19AI302 </td>
-                <td align="center">Engineering Design and Modelling</td>
-            </tr>
-            <tr>
-                <td align="center">5</td>
-                <td align="center">19MA201</td>
-                <td align="center">Calculus and Matrix Algebra</td>
-            </tr>
-             <tr>
-                <td align="center">6</td>
-                <td align="center">19EN105</td>
-                <td align="center">Public Speaking</td>
-            </tr>
-            <tr>
-                <td align="center">7</td>
-                <td align="center">19EE305</td>
-                <td align="center">Basic Electrical, Electronics and Measurement Engineering</td>
-            </tr>
-             <tr>
-                <td align="center">8</td>
-                <td align="center">ECA-SCOFT-M</td>
-                <td align="center">SCOFT Mentor Meet</td>
-            </tr>
-        </table>
+        <br> 
+        <table border="5" cellpadding="7" cellspacing="2" align="center">
+         <tr>
+           <th><h4>S.NO</h4></th>    
+           <th><h4>SUBJECT CODE </h4></th>
+           <th><h4>SUBJECT NAME </h4></th>
+         </tr>
+         <tr>
+            <th>1.</th>
+            <td>4S3-1</td>
+            <td>PYTHON PROGRAMMING  </td>
+         </tr>
+         <tr>
+             <th>2.</th>
+             <td>4V1-2</td>
+             <td>BASIC GERMAN  </td>
+          </tr> 
+          <tr>
+             <th>3.</th>
+             <td>4I3-1</td>
+             <td>DIGITAL ELECTRONICS </td>
+          </tr> 
+          <tr>
+             <th>4.</th>
+             <td>4L1-1</td>
+             <td>FUNDAMENDALS OF WEB APPLICATION DEVELOPMENT </td>
+          </tr>
+           <tr>
+             <th>5.</th>
+             <td>4M3-1</td>
+             <td>CALCULUS AND MATRIX ALGEBRA  </td>
+          </tr>
+          <tr>
+             <th>6.</th>
+             <td>6J1-1</td>
+             <td>ENGINEERING DESIGNING AND MODELLING   </td>
+          </tr>
+         </table>   
     </body>
 </html>
 
 ```
 
 ## OUTPUT
-<img width="1271" height="781" alt="Screenshot 2026-12-07 181709" src="https://github.com/user-attachments/assets/2493ef63-2b1d-41cd-b23b-755b15b4965d" />
+<img width="1022" height="591" alt="Screenshot 2026-12-10 100936" src="https://github.com/user-attachments/assets/fa44af87-4c06-40a4-a89e-8949f0c8a595" />
 
 
 ## RESULT
