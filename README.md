@@ -134,7 +134,7 @@ Execute the program using runserver command.
 ```
 
 ## OUTPUT
-<img width="1022" height="591" alt="Screenshot 2026-12-10 100936" src="https://github.com/user-attachments/assets/fa44af87-4c06-40a4-a89e-8949f0c8a595" />
+![alt text](<Screenshot 2026-12-11 102525.png>)
 
 
 ## RESULT
